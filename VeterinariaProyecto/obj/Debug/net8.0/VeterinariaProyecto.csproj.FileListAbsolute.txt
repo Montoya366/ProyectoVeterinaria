@@ -1,0 +1,8 @@
+C:\Users\50585\source\repos\VeterinariaProyecto\obj\Debug\net8.0\VeterinariaProyecto.csproj.AssemblyReference.cache
+C:\Users\50585\source\repos\VeterinariaProyecto\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\50585\source\repos\VeterinariaProyecto\obj\Debug\net8.0\VeterinariaProyecto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\50585\source\repos\VeterinariaProyecto\obj\Debug\net8.0\VeterinariaProyecto.AssemblyInfoInputs.cache
+C:\Users\50585\source\repos\VeterinariaProyecto\obj\Debug\net8.0\VeterinariaProyecto.AssemblyInfo.cs
+C:\Users\50585\source\repos\VeterinariaProyecto\obj\Debug\net8.0\VeterinariaProyecto.csproj.CoreCompileInputs.cache
+C:\Users\50585\source\repos\VeterinariaProyecto\obj\Debug\net8.0\VeterinariaProyecto.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\50585\source\repos\VeterinariaProyecto\obj\Debug\net8.0\VeterinariaProyecto.MvcApplicationPartsAssemblyInfo.cache
